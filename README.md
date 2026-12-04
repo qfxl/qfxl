@@ -1,8 +1,5 @@
 - 👋 Hi, I’m @qfxl
-- 👀 I’m interested in Android,Java,Web
-- 🌱 I’m currently learning Java,Rust
-- 💞️ I’m looking to work in japan
-- 📫 reach me 531288874@qq.com
+- 📫 reach me xuyonghong0822@gmail.com
 
 <!---
 qfxl/qfxl is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
